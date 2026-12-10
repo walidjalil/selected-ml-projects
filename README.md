@@ -27,7 +27,7 @@ A selection of my machine learning projects and degree theses from KTH Royal Ins
 <p>Conducted single- and multi-GPU training experiments, using gradient accumulation to handle memory-intensive transformer training. Peak VRAM usage reached 76 GB during Hi-TRS training.</p>
 <p>The experiments demonstrated moderate correlations with human judgments and identified limitations of existing objective evaluation metrics.</p>
 <p><sub><strong>Methods &amp; Technologies:</strong> Python, PyTorch, Transformers, self-supervised learning, fine-tuning, representation learning, Fréchet Gesture Distance, kernel-based distance metrics, multi-GPU training, NVIDIA A100, gradient accumulation, statistical evaluation.</sub></p>
-<p><a href="reports/master-thesis-seed.pdf">Master's thesis</a></p>
+<p><a href="https://github.com/walidjalil/motion-evaluation-thesis-Electronic-Arts">Source code</a> | <a href="reports/master-thesis-seed.pdf">Master's thesis</a></p>
 </td>
 </tr>
 </table>
