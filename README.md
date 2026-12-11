@@ -36,7 +36,7 @@ A selection of my machine learning projects and degree theses from KTH Royal Ins
 <tr>
 <td>
 <p><strong>Variational Denoising Network (VDN)</strong><br>
-<sub><strong>NeurIPS 2019 Reproducibility Challenge – DD2412, Deep Learning, Advanced Course, KTH</strong></sub></p>
+<sub><strong>NeurIPS 2019/2020 Reproducibility Challenge – DD2412, Deep Learning, Advanced Course, KTH</strong></sub></p>
 <p><img src="https://img.shields.io/static/v1?label=&amp;message=PyTorch&amp;color=1e3a5f&amp;style=flat-square" alt="PyTorch"> <img src="https://img.shields.io/static/v1?label=&amp;message=U-Net+%2F+DnCNN&amp;color=426b91&amp;style=flat-square" alt="U-Net / DnCNN"> <img src="https://img.shields.io/static/v1?label=&amp;message=Multi-GPU&amp;color=475569&amp;style=flat-square" alt="Multi-GPU"> <img src="https://img.shields.io/static/v1?label=&amp;message=Google+Cloud&amp;color=475569&amp;style=flat-square" alt="Google Cloud"> <img src="https://img.shields.io/static/v1?label=Course+grade&amp;message=A&amp;color=287451&amp;style=flat-square" alt="Course grade: A"></p>
 <p>Reproduced and extended the paper <em>Variational Denoising Network: Toward Blind Noise Modeling and Removal</em>. Implemented U-Net and DnCNN architectures from scratch in PyTorch, combining them within a Bayesian framework to jointly estimate clean images and noise distributions.</p>
 <p>Communicated with the original authors to clarify implementation details and investigate discrepancies between the paper, source code and training logs. Conducted GPU training experiments on Google Cloud Platform using NVIDIA Tesla V100 and P100 GPUs, including multi-GPU setups, with 320,000 image patches per epoch.</p>
