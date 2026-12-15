@@ -2,6 +2,12 @@
 
 A selection of my machine learning projects and degree theses from KTH Royal Institute of Technology, together with independent work. The collection covers probabilistic modelling, deep learning, generative models and LLM systems.
 
+## Current Research & Development
+
+**Continual Learning for LLM Agents (In Progress)**
+
+Exploring memory-based reinforcement learning and self-evolving agent architectures inspired by [Memento](https://arxiv.org/abs/2508.16153) and [Memento-Skills](https://arxiv.org/abs/2603.18743). The aim is to extend the existing incident response agent with persistent skill memory, reflective updates and adaptive skill retrieval, without updating the underlying LLM weights.
+
 <table width="100%">
 <tr>
 <td>
