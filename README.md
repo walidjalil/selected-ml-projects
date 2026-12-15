@@ -6,7 +6,9 @@ A selection of my machine learning projects and degree theses from KTH Royal Ins
 
 **Continual Learning for LLM Agents (In Progress)**
 
-Exploring memory-based reinforcement learning and self-evolving agent architectures inspired by [Memento](https://arxiv.org/abs/2508.16153) and [Memento-Skills](https://arxiv.org/abs/2603.18743). The aim is to extend the existing incident response agent with persistent skill memory, reflective updates and adaptive skill retrieval, without updating the underlying LLM weights.
+Exploring memory-based reinforcement learning and self-evolving agent architectures inspired by [Memento](https://arxiv.org/abs/2508.16153), [Memento-II](https://arxiv.org/abs/2512.22716) and [Memento-Skills](https://arxiv.org/abs/2603.18743). The aim is to implement and evaluate an agent that learns from experience through persistent skill memory, reflective updates and adaptive skill retrieval, without updating the underlying LLM weights.
+
+## Completed Projects
 
 <table width="100%">
 <tr>
